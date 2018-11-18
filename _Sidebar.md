@@ -1,4 +1,4 @@
-Home
-Set Up
-Full List Of Options
-API
+* Home
+* Set Up
+* Full List Of Options
+* API
