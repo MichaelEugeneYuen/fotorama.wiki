@@ -21,35 +21,45 @@ Options can be passed via data attributes:
 ...
 
 **width** Number or String
+
 Stage container width in pixels or percents.
 
 **minwidth** Number or String
+
 Stage container minimum width in pixels or percents.
 
 **maxwidth** Number or String
+
 Stage container maximum width in pixels or percents.
 
 **height** Number or String
+
 Stage container height in pixels or percents.
 
 **minheight** Number or String
+
 Stage container minimum height in pixels or percents.
 
 **maxheight** Number or String
+
 Stage container maximum height in pixels or percents.
 
 **ratio** Number or String
+
 Width divided by height. Recommended if you’re using percentage width.
 
 Article: Dimensions
 
 **margin** Number
+
 Horizontal margins for frames in pixels.
 
 **glimpse** Number or String
+
 Glimpse size of nearby frames in pixels or percents.
 
 **nav** String or Boolean
+
 Navigation style:
 
 'dots' Default
@@ -61,26 +71,33 @@ Nothing.
 Article: Thumbnails
 
 **navposition** Number or String
+
 Navigation container position relative to stage: 'bottom' or 'top'.
 
 Article: Navigation position
 
 **navwidth** String
+
 Navigation container width in pixels or percents.
 
 **thumbwidth** Number
+
 Thumbnail width in pixels.
 
 **thumbheight** Number
+
 Thumbnail height in pixels.
 
 **thumbmargin** Number
+
 Size of thumbnail margins.
 
 **thumbborderwidth** Number
+
 Border width of the active thumbnail.
 
 **allowfullscreen** Boolean or String
+
 Allows fullscreen:
 
   false Default
@@ -89,6 +106,7 @@ Allows fullscreen:
   Article: Fullscreen
 
 **fit** String
+
 How to fit an image into a fotorama:
 
   'contain' Default
@@ -98,9 +116,11 @@ How to fit an image into a fotorama:
   Article: Fit
 
 **thumbfit** String
+
 How to fit thumbnail into its frame, cover by default.
 
 **transition** String
+
 Defines what transition to use:
 
   'slide' Default
@@ -110,40 +130,49 @@ Defines what transition to use:
   Defines alternative transition to use on click.
 
 **transitionduration** Number
+
 Animation length in milliseconds.
 
 Article: Transition
 
 **captions** Boolean
+
 Captions visibility.
 
 Article: Captions
 
 **hash** Boolean
+
 Article: Hash
 
 **startindex** Number or String
+
 Index or id of the frame that will be shown upon initialization of the fotorama.
 
 **loop** Boolean
+
 Enables loop.
 
 Article: Loop
 
 **autoplay** Boolean or Number
+
 Enables slideshow. Turn it on with true or any interval in milliseconds.
 
 **stopautoplayontouch** Boolean
+
 Stops slideshow at any user action with the fotorama.
 
 Article: Autoplay
 
 **keyboard** Boolean or Object
+
 Enables keyboard navigation.
 
 Article: Keyboard
 
 **arrows** Boolean
+
 Turns on navigation arrows over the frames.
 
   true Default
@@ -154,24 +183,29 @@ Turns on navigation arrows over the frames.
   Moving between frames by clicking.
 
 **swipe** Boolean
+
 Moving between frames by swiping.
 
 **trackpad** Boolean
+
 Enables trackpad support and horizontal mouse wheel as well.
 
   Article: Arrows, click, swipe
 
 **shuffle** Boolean
+
 Shuffles frames at launch.
 
   Article: Shuffle
 
 **direction** String
+
 Sets the frames direction: ltr or rtl.
 
   Article: Right-to-left
 
 **spinner** Object
+
 Spinner options:
 
     $('.fotorama').fotorama({
@@ -183,6 +217,7 @@ Spinner options:
 Spin.js docs
 
 **shadows** Boolean
+
 Enables shadows.
 
   Defaults
