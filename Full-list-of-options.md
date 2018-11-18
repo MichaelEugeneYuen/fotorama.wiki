@@ -1,4 +1,3 @@
-**## Full list of options**
 Options can be passed via data attributes:
 
     <div class="fotorama"
