@@ -9,6 +9,7 @@ Options can be passed via data attributes:
       <img src="1.jpg">
       <img src="2.jpg">
     </div>
+
 ...or JavaScript:
 
     $('.fotorama').fotorama({
