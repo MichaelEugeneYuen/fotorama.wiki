@@ -1,4 +1,4 @@
 * Home
 * Set Up
 * Full List Of Options
-* API
+* [API](https://github.com/MichaelEugeneYuen/fotorama/wiki/API)
